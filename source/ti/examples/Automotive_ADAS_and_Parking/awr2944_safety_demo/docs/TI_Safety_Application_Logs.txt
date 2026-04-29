@@ -1,0 +1,834 @@
+[BOOTLOADER_PROFILE] Boot Media       : NOR SPI FLASH
+[BOOTLOADER_PROFILE] Boot Media Clock : 80.000 MHz
+[BOOTLOADER_PROFILE] Boot Image Size  : 67 KB
+[BOOTLOADER_PROFILE] Cores present    :
+unknown
+[BOOTLOADER PROFILE] System_init                      :         73us
+[BOOTLOADER PROFILE] Drivers_open                     :         17us
+[BOOTLOADER PROFILE] Board_driversOpen                :         21us
+[BOOTLOADER PROFILE] CPU load                         :      77543us
+[BOOTLOADER_PROFILE] SBL Total Time Taken             :      77656us
+
+Image loading done, switching to application ...
+INFO: Bootloader_socCpuResetRelease:259: PBIST memory tests exeucted by RBL, RINFOL : 0xC0A0 and RINFOU : 0x0
+INFO: Bootloader_runCpu:155: CPU r4 is initialized to 200000000 Hz !!!
+
+
+ PBIST Application
+
+ Starting PBIST failure insertion test on DSP PBIST
+ PBIST failure Insertion test complete for DSP BIST
+PBIST Failure Insertion Test completed in 19 micro secs
+
+ Starting PBIST test on DSP PBIST
+ PBIST complete for DSS C66 STCROM
+ PBIST complete for HWA STCROM
+ PBIST complete for DSS PBISTROM
+ PBIST complete for C66 L1D
+ PBIST complete for C66 L1P
+ PBIST complete for PBIST C66 L2 TAG
+ PBIST complete for DSS HWA
+ PBIST complete for DSS HWA MBOX
+ PBIST complete for PBIST DSS L3 BANKA SUB0
+ PBIST complete for PBIST DSS L3 BANKB SUB0
+ PBIST complete for PBIST DSS L3 BANKC SUB0
+ PBIST complete for DSS MBOX RAM
+ PBIST complete for DSS TPCC RAM
+ PBIST complete for DSS L2 BANK0
+ PBIST complete for DSS L2 BANK1
+ PBIST complete for DSS L2 PARITY
+ PBIST complete for HWA RAM
+ PBIST complete for DSS CBUF
+ PBIST complete for PBIST DSS L3 BANKA SUB1
+ PBIST complete for PBIST DSS L3 BANKB SUB1
+ PBIST complete for PBIST DSS L3 BANKB SUB2
+ PBIST complete for PBIST DSS L3 BANKC SUB1
+
+All tests have passed.
+
+ Starting PBIST failure insertion test on TOP PBIST
+ PBIST failure Insertion test complete for TOP BIST
+PBIST Failure Insertion Test completed in 19 micro secs
+
+ Starting PBIST test on TOP PBIST
+ PBIST complete for ADCBUF
+ PBIST complete for TPCC
+ PBIST complete for MAILBOX
+ PBIST complete for COREB VIM
+ PBIST complete for MCAN
+ PBIST complete for SPIA
+ PBIST complete for SPIB
+ PBIST complete for CORE B R5FSS RAM
+ PBIST complete for MSS_L2_1
+ PBIST complete for CPSW
+ PBIST complete for GPADC
+ PBIST complete for RETRAM
+ PBIST complete for STCROM
+ PBIST complete for CORE B ATCM
+ PBIST complete for CORE B BTCM
+
+All tests have passed.
+R5F STC Test Application started.
+If R5F STC test is successfull,R5F Core will go in to Reset.
+R5F Core is Reset.
+R5F STC is done Successfully & Passed.
+INFO: Bootloader_runCpu:155: CPU c66ss0 is initialized to 360000000 Hz !!!
+INFO: Bootloader_runSelfCpu:217: All done, reseting self ...
+
+
+**********************************************************************************
+
+DSS Safety Mechanims Logs
+
+HWA Parity Test Application
+
+HWA TEST START : starting
+
+All test passed for HWA Parity Application
+
+ ECC Test Application for HWA Memory
+
+ ECC UC-1 and UC-2 Test
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+ UC-2: Injected 2-bit error and got ESM Interrupt
+
+All Use_Cases have passed for ECC Test Application for HWA Memory.
+
+ECC Test Application for L3 Memory
+
+ ECC UC-1 and UC-2 Test
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+ UC-2: Injected 2-bit error and got ESM Interrupt
+
+All Use_Cases have passed for ECC Test Application for L3 Memory.
+
+ ECC Test Appliaction for DSS Mailbox memory
+
+ ECC UC-1 and UC-2 Test
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+ UC-2: Injected 2-bit error and got ESM Interrupt
+
+All Use_Cases have passed for ECC Test Appliaction for DSS Mailbox memory.
+
+DSS TPCC PARITY Example : Started
+
+All tests have passed for TPCC Parity Test Application.
+
+**********************************************************************************
+
+ MSS Safety Mechanims Logs
+
+TCM Parity Test Application Statrting
+
+TCM PARITY Test Applaiction : Started
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: ATCM0 Started
+
+MSS ATCM0 Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: ATCM1 Started
+
+MSS ATCM1 Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: B0TCM0 Started
+
+MSS B0TCM0 Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: B0TCM1 Started
+
+MSS B0TCM1 Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: B1TCM0 Started
+
+MSS B1TCM0 Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TCM PARITY: B1TCM1 Started
+
+MSS B1TCM1 Parity : Completed
+
+All tests have passed for TCM Parity Test Application.
+
+ECC Test Application for ATCM
+
+ECC UC-1 and UC-2 Test
+
+ECC_Test_init: Exception init complete
+
+ECC_Test_init: Initialize of R5FSS0 CORE0 ECC Memory is complete
+
+ESM_Test_init: Init MSS ESM complete
+
+ECC_Test_init: R5FSS0 CORE0 ECC initialization is completed
+
+R5FSS0 CORE0 ATCM0 BANK0 Single bit error inject: starting
+
+R5FSS0 CORE0 ATCM0 BANK0 Single bit error inject at pErrMem = 0x00000510 and the value of pErrMem is 0x00000000 :test complete
+
+Waiting for ESM Interrupt
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+R5FSS0 CORE0 ATCM0 BANK0 Double bit error inject: starting
+
+R5FSS0 CORE0 ATCM0 BANK0 Double bit error inject: pErrMem fixed location = 0x00000510 once test complete: the value of pErrMem is 0x00000000
+
+Waiting for ESM Interrupt
+
+UC-2: Injected 2-bit error and ESM Interrupt not occured
+
+All tests have passed for ECC Test Application for ATCM.
+
+ECC Test Application for BTCM
+
+ECC UC-1 and UC-2 Test
+
+ECC_Test_init: Exception init complete
+
+ECC_Test_init: Initialize of R5FSS0 CORE0 ECC Memory is complete
+
+ESM_Test_init: Init MSS ESM complete
+
+ECC_Test_init: R5FSS0 CORE0 ECC initialization is completed
+
+R5FSS0 CORE0 BTCM Single bit error inject: starting
+
+R5FSS0 CORE0 BTCM Single bit error inject at pErrMem = 0x00080004 and the value of pErrMem is 0x00000000 :test complete
+
+Waiting for ESM Interrupt
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+R5FSS0 CORE0 BTCM Double bit error inject: starting
+
+R5FSS0 CORE0 BTCM Double bit error inject: pErrMem fixed location = 0x00080004 once test complete: the value of pErrMem is 0x00000000
+
+Waiting for ESM Interrupt
+
+UC-2: Injected 2-bit error and ESM Interrupt not occured
+
+All tests have passed for ECC Test Application for BTCM.
+
+ECC Test Application for MCAN Memory
+
+ECC UC-1 and UC-2 Test
+
+ECC_Test_init: Initialize of MCANA ECC Memory is complete
+
+ECC_Test_init: MCANA ECC initialization is completed
+
+ESM_Test_init: Init MCANA ESM single bit complete
+
+MCANA Single bit error inject: starting
+
+MCANA Single bit error inject at pErrMem = 0x02040000 and the value of pErrMem is 0x00000000 :test complete
+
+Read data =  0x01010101
+
+Read data =  0x02020202
+
+Read data =  0x03030303
+
+Read data =  0x04040404
+
+Read data =  0x05050505
+
+Read data =  0x06060606
+
+Read data =  0x07070707
+
+Read data =  0x08080808
+
+Read data =  0x09090909
+
+Read data =  0x0A0A0A0A
+
+Waiting for ESM Interrupt
+
+UC-1: Injected 1-bit error and got ESM Interrupt
+
+ESM_Test_init: Init MCANA ESM double bit complete
+
+MCANA double bit error inject: starting
+
+MCANA Double bit error inject: pErrMem fixed location = 0x02040000 once test complete: the value of pErrMem is 0x00000007
+
+Read data =  0x01010101
+
+Read data =  0x02020202
+
+Read data =  0x03030303
+
+Read data =  0x04040404
+
+Read data =  0x05050505
+
+Read data =  0x06060606
+
+Read data =  0x07070707
+
+Read data =  0x08080808
+
+Read data =  0x09090909
+
+Read data =  0x0A0A0A0A
+
+Waiting for ESM Interrupt
+
+UC-2: Injected 2-bit error and got ESM Interrupt
+
+All tests have passed for ECC Test Application for MCAN Memory.
+
+ DCC Test Application
+
+USECASE: 0
+
+Source clock: XTAL_CLK
+
+Test clock: MSS_MCANA_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and waiting for Error interrupt
+SDL DCC EXAMPLE TEST: DCC Generated Error interrupt
+SDL DCC EXAMPLE TEST: Indicating clock drift/change
+
+UC-0 Completed Successfully
+
+USECASE: 1
+
+Source clock: XTAL_CLK
+
+Test clock: MSS_MCANA_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: DCC Generated completion interrupt
+SDL DCC EXAMPLE TEST: No Clock Drift was observed
+
+UC-1 Completed Successfully
+
+USECASE: 2
+
+Source clock: XTAL_CLK
+
+Test clock: MSS_MCANA_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and running for some time
+
+UC-2 Completed Successfully
+
+USECASE: 3
+
+Source clock: XTAL_CLK
+
+Test clock: SYS_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: DCC Generated completion interrupt
+SDL DCC EXAMPLE TEST: No Clock Drift was observed
+
+UC-3 Completed Successfully
+
+USECASE: 4
+
+Source clock: XTAL_CLK
+
+Test clock: PLL_PER_HSDIV1_CLKOUT1
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and waiting for Error interrupt
+SDL DCC EXAMPLE TEST: DCC Generated Error interrupt
+SDL DCC EXAMPLE TEST: Indicating clock drift/change
+
+UC-4 Completed Successfully
+
+USECASE: 5
+
+Source clock: XTAL_CLK
+
+Test clock: MSS_MCANA_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and running for some time
+
+UC-5 Completed Successfully
+
+USECASE: 6
+
+Source clock: SYS_CLK
+
+Test clock: MSS_MCANA CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and running for some time
+
+UC-6 Completed Successfully
+
+USECASE: 7
+
+Source clock: SYS_CLK
+
+Test clock: MSS_MCANA CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and waiting for Error interrupt
+SDL DCC EXAMPLE TEST: DCC Generated Error interrupt
+SDL DCC EXAMPLE TEST: Indicating clock drift/change
+
+UC-7 Completed Successfully
+
+USECASE: 8
+
+Source clock: XTAL_CLK
+
+Test clock: SYS_CLK
+
+DCC_Test_init: Init ESM complete
+SDL DCC EXAMPLE TEST: Seed values calculation done.
+SDL DCC EXAMPLE TEST: Enabling DCC and running for some time
+
+UC-8 Completed Successfully
+
+ All tests have passed for DCC Test Applaiction.
+
+ ECC BUS SAFETY Test Application
+
+ ECC BUS SAFETY TEST START : starting
+
+Applications Name: CR5A_AHB_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 24  micro secs
+
+Applications Name: CR5B_AHB_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: TPTC_A0_WR_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: TPTC_A1_WR_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: TPTC_B0_WR_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 19  micro secs
+
+Applications Name: TPTC_A0_RD_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 64  micro secs
+
+Applications Name: TPTC_A0_RD_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 37  micro secs
+
+Applications Name: TPTC_A0_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: TPTC_A1_RD_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 49  micro secs
+
+Applications Name: TPTC_A1_RD_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 34  micro secs
+
+Applications Name: TPTC_A1_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: TPTC_B0_RD_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 49  micro secs
+
+Applications Name: TPTC_B0_RD_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 34  micro secs
+
+Applications Name: TPTC_B0_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_MBOX_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_MBOX_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_MBOX_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: MSS_L2_A_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_L2_B_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: MSS_DMM_SLV_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 36  micro secs
+
+Applications Name: MSS_DMM_SLV_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_DMM_SLV_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_DMM_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: MSS_GPADC_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_GPADC_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_GPADC_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_PCR_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 49  micro secs
+
+Applications Name: MSS_PCR_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 36  micro secs
+
+Applications Name: MSS_PCR_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: MSS_PCR2_SEC_Test in Interrupt Method  PASSED  and Time taken for the Test is 48  micro secs
+
+Applications Name: MSS_PCR2_DED_Test in Interrupt Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_PCR2_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_MCRC_SEC_Test in Interrupt  Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_MCRC_DED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 24  micro secs
+
+Applications Name: MSS_MCRC_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_QSPI_SEC_Test in Interrupt  Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_QSPI_DED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_QSPI_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_SWBUF_SEC_Test in Interrupt  Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_SWBUF_DED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 24  micro secs
+
+Applications Name: MSS_SWBUF_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_TO_MDO_SEC_Test in Interrupt  Method  PASSED  and Time taken for the Test is 35  micro secs
+
+Applications Name: MSS_TO_MDO_DED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_TO_MDO_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: DAP_R232_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_SCRP_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 23  micro secs
+
+Applications Name: MSS_CR5A_AXI_WR_RED_Test in Interrupt  Method  PASSED  and Time taken for the Test is 21  micro secs
+
+Applications Name: MSS_CR5B_AXI_WR_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 22  micro secs
+
+Applications Name: MSS_CR5A_AXI_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5B_AXI_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5A_AXI_S_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5B_AXI_S_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5B_AXI_RD_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5A_AXI_S_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 20  micro secs
+
+Applications Name: MSS_CR5B_AXI_S_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 19  micro secs
+
+Applications Name: MSS_CPSW_RED_Test in Interrupt Method  PASSED  and Time taken for the Test is 21  micro secs
+
+ All tests have passed for ECC Bus Safety Applaiction.
+
+ MCRC Test Application
+
+MCRC AUTO CPU mode on Channel 1: Transfer Test Started...
+
+Calculating Reference MCRC signature Value.
+
+ MCRC signature value : 0x1c133adab4dd50fU
+
+MCRC Full Mode Computation Time: 5293us
+
+Sector signature matches - Passed
+
+Calculated MCRC signature value : 0x01c133adab4dd50fU
+
+EDMA Data transfer completed !!
+
+MCRC Auto Mode Computation Time: 17us
+
+MCRC AUTO CPU mode on Channel 2: Transfer Test Started...
+
+Using Pre-Defined Reference MCRC signature Value.
+
+Pre-defined MCRC signature value : 0x1c133adab4dd50fU
+
+Sector signature matches - Passed
+
+Calculated MCRC signature value : 0x01c133adab4dd50fU
+
+EDMA Data transfer completed !!
+
+MCRC Auto Mode Computation Time: 15us
+
+ TPCC Parity Test Application for MSS Instance
+
+MSS TPCC PARITY Example : Started
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TPCCA Parity
+
+Param Register = 82000007
+
+MSS TPCCA Parity : Completed
+
+ESM_Test_init: Init MSS ESM complete
+
+MSS TPCCB Parity
+
+Param Register = 82000007
+
+MSS TPCCB Parity : Completed
+
+All tests have passed for TPCC Parity Test Application.
+
+Debug: ADCBUF Instance 10292CE0 has been reopened successfully
+
+*****************************************r
+
+Debug: Launching the mmwaveLink
+
+******************************************
+
+Debug: CRC Channel 1 has been opened successfully
+
+mmWave Link Initialization Pass
+
+Debug: BootupStatus = 0x3b3b7ffa
+
+Debug: Finished get radarSS bootup status to BSS
+
+Get radarSS bootup status Pass
+
+Debug: Finished rlRfSetDeviceCfg
+
+Set Async event config status Pass
+
+Debug: Set HSI clock successfully
+
+Set HSI clock status Pass
+
+Debug: Finished rlDeviceConfigureAckTimeout
+
+Set ACK timeout status Pass
+
+Debug: Die ID Status
+
+Val0 : 2313257, Val1: 34, Val2: 6, Val3: 526
+
+Get Device Die ID Status Pass
+
+Debug: Finished set channel configurations to BSS
+
+Set mmWave Link Channel Config Pass
+
+Debug: Finished setAdcOutConfig to BSS
+
+Set mmWave Link ADC Out Config Pass
+
+
+Debug: ADCbuf configuration is done!!
+
+mmWave Link Enable/Disable Calibration Pass
+
+Debug: RF start successfully
+
+mmWave Link RF Calibration Pass
+
+mmWave Link Calib/Monitoring config Pass
+
+Debug: Finished rlSetProfileConfig
+
+Set mmWave Link Profile config Pass
+
+Debug: Finished rlSetChirpConfig
+
+Set mmWave Link Chirp config Pass
+
+Debug: Finished rlSetFrameConfig
+
+----------Debug: Monitoring Configuration-----------
+
+Debug: Finished rlRfDigMonEnableConfig configurations to BSS
+
+Set mmWave Link digital monitor Enable
+
+Debug: Finished information related to  rlRfDigMonPeriodicConfig monitoring configurations to BSS
+
+Set mmWave Link digital monitor periodic Config
+
+Debug: Finished temperature monitoring configurations to BSS
+
+Set mmWave Link RF temperature monitor Config
+
+Debug: Finished RX gain and phase monitoring configurations to BSS
+
+Set mmWave Link RF RX gain and phase monitor Config
+
+Debug: Finished RX IF filter attenuation monitoring configurations to BSS
+
+Set mmWave Link RF RX IF stage monitor Config
+
+Debug: Finished information related to TX Power monitor configurations to BSS
+
+Set mmWave Link RF Tx power monitor Config
+
+Debug: Finished information related to TX ball break configurations to BSS
+
+Set mmWave Link RF Tx ballbreak monitor Config
+
+Debug: Finished information related to TX gain and phase mismatch monitoring configurations to BSS
+
+Set mmWave Link RF TX gain and phase mismatch monitor Config
+
+Debug: Finished information related to synthesizer frequency configurations to BSS
+
+Set mmWave Link Rf synth freq Config
+
+Debug: Finished information related to TX Internal Analog Signals configurations to BSS
+
+Set mmWave Link Rf TX internal analog signal Config
+
+Debug: Finished information related to RX Internal Analog Signals configurations to BSS
+
+Set mmWave Link Rf RX internal analog signal Config
+
+Debug: Finished information related to Power Management, Clock generation and LO distribution configurations to BSS
+
+Set mmWave Link Rf pm,clock Config
+
+Debug: Finished information related to GPADC Internal Analog Signals monitoring configurations to BSS
+
+Set mmWave Link GPADC Internal Analog Signals Config
+
+Debug: Finished information related to APLL and Synthesizer's control voltage signals monitoring configurations to BSS
+
+Set mmWave Link MmwaveLink_setRfPllContrlVoltMonConfig Config
+
+Debug: Finished information related to the DCC based clock frequency monitoring configurations to BSS
+
+Set mmWave Link Dual Clk Config
+
+Debug: Finished rlRfAnaMonConfig configurations to BSS
+
+----------------------------------------------------
+
+Start Monitoring Pass
+
+Sensor Start
+Debug: Frames are already stopped  [21]
+
+Sensor Stop
+
+----------------------------------------------------
+
+
+Monitoring results Pass
+
+--------------Debug: Monitoring Report--------------
+
+RL_RF_AE_MON_TEMPERATURE_REPORT_SB [0x13]
+
+RL_RF_AE_MON_RX_GAIN_PHASE_REPORT [0xf]
+
+RL_RF_AE_MON_RX_IF_STAGE_REPORT [0x5]
+
+RL_RF_AE_MON_TX0_POWER_REPORT [0x3]
+
+RL_RF_AE_MON_TX1_POWER_REPORT [0x3]
+
+RL_RF_AE_MON_TX2_POWER_REPORT [0x3]
+
+RL_RF_AE_MON_TX3_POWER_REPORT [0x3]
+
+RL_RF_AE_MON_TX0_BALLBREAK_REPORT [0x1]
+
+RL_RF_AE_MON_TX1_BALLBREAK_REPORT [0x1]
+
+RL_RF_AE_MON_TX2_BALLBREAK_REPORT [0x1]
+
+RL_RF_AE_MON_TX3_BALLBREAK_REPORT [0x1]
+
+RL_RF_AE_MON_Adv_TX_GAIN_MISMATCH_REPORT [0x3]
+
+RL_RF_AE_MON_SYNTHESIZER_FREQ_REPORT [0x1]
+
+RL_RF_AE_MON_TX0_INT_ANA_SIG_REPORT [0x3]
+
+RL_RF_AE_MON_TX1_INT_ANA_SIG_REPORT [0x3]
+
+RL_RF_AE_MON_TX2_INT_ANA_SIG_REPORT [0x3]
+
+RL_RF_AE_MON_TX2_INT_ANA_SIG_REPORT [0x3]
+
+RL_RF_AE_MON_RX_INT_ANALOG_SIG_REPORT [0xff]
+
+RL_RF_AE_MON_PMCLKLO_INT_ANA_SIG_REPORT [0x3]
+
+RL_RF_AE_MON_GPADC_INT_ANA_SIG_REPORT [0x7]
+
+RL_RF_AE_MON_PLL_CONTROL_VOLT_REPORT [0x37]
+
+RL_RF_AE_MON_DCC_CLK_FREQ_REPORT [0x3f]
+
+----------------------------------------------------
+All tests have completed!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

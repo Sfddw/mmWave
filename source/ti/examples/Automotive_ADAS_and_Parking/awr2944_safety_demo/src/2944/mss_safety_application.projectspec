@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectSpec>
+    <applicability>
+        <when>
+            <context
+                deviceFamily="ARM"
+                deviceId="Cortex R.AWR2944"
+            />
+        </when>
+    </applicability>
+
+    <import spec="dss_safety_application.projectspec"/>
+
+    <project
+        title="AWR294x_Safety_Design"
+        name = "safety_application_awr294x-evm_r5fss0-0_nortos_ti-arm-clang"
+        products="sysconfig:1.14.0;com.ti.MCU_PLUS_SDK_AWR294X:9.0.0.15;com.ti.MMWAVE_MCUPLUS_SDK:4.4.1.02"
+        configurations="
+                Debug,
+                Release,
+        "
+        connection="TIXDS110_Connection.xml"
+        toolChain="TICLANG"
+        cgtVersion="2.1.2"
+        device="Cortex R.AWR2944"
+        deviceCore="Cortex_R5_0"
+        ignoreDefaultDeviceSettings="true"
+        ignoreDefaultCCSSettings="true"
+        endianness="little"
+        outputFormat="ELF"
+        outputType="executable"
+
+        compilerBuildOptions="
+            -I${CG_TOOL_ROOT}/include/c
+            -I${MCU_PLUS_SDK_PATH}/source
+            -I${MMWAVE_AWR294X_DFP_INSTALL_PATH}
+            -I${MMWAVE_SDK_INSTALL_PATH}
+            -I${PROJECT_LOC}
+            -I${PROJECT_LOC}/MSS/
+            -I${PROJECT_LOC}/MSS/mssgenerated
+            -mcpu=cortex-r5
+            -mfloat-abi=hard
+            -mfpu=vfpv3-d16
+            -mthumb
+            -Wall
+            -Werror
+            -g
+            -Wno-gnu-variable-sized-type-not-at-end
+            -DSOC_AWR294X
+            -DR5F_INPUTS
+            -DSUBSYS_MSS
+        "
+        linkerBuildOptions="
+            -i${MCU_PLUS_SDK_PATH}/source/kernel/nortos/lib
+            -i${MCU_PLUS_SDK_PATH}/source/drivers/lib
+            -i${MCU_PLUS_SDK_PATH}/source/board/lib
+            -i${MCU_PLUS_SDK_PATH}/source/sdl/lib
+            -i${MMWAVE_AWR294X_DFP_INSTALL_PATH}/ti/control/mmwavelink/lib
+            -i${CG_TOOL_ROOT}/lib
+            -i${PROJECT_LOC}
+            -m=${ProjName}.${ConfigName}.map
+            --diag_suppress=10063
+            --ram_model
+            --reread_libs
+            
+        "
+        postBuildStep="$(MAKE) -C ${CCS_PROJECT_DIR} -f makefile_ccs_bootimage_gen OUTNAME=${BuildArtifactFileBaseName} PROFILE=${ConfigName} MCU_PLUS_SDK_PATH=${MCU_PLUS_SDK_PATH} CG_TOOL_ROOT=${CG_TOOL_ROOT} CCS_INSTALL_DIR=${CCS_INSTALL_DIR} CCS_IDE_MODE=${CCS_IDE_MODE}"
+
+        enableSysConfigTool="true"
+        sysConfigBuildOptions="
+          --context r5fss0-0 --part Default --package ETS
+        "
+
+        description="A safety_application NORTOS project">
+
+        <configuration name="Debug"
+            compilerBuildOptions="
+                -D_DEBUG_=1
+            "
+            linkerBuildOptions="
+                -lnortos.awr294x.r5f.ti-arm-clang.debug.lib
+                -ldrivers.awr294x.r5f.ti-arm-clang.debug.lib
+                -lboard.awr294x.r5f.ti-arm-clang.debug.lib
+                -lsdl.awr294x.r5f.ti-arm-clang.debug.lib
+                -lmmwavelink_r5f.lib
+                -llibc.a
+                -llibsysbm.a
+            "
+        ></configuration>
+        <configuration name="Release"
+            compilerBuildOptions="
+                -Os
+            "
+            linkerBuildOptions="
+                -lnortos.awr294x.r5f.ti-arm-clang.release.lib
+                -ldrivers.awr294x.r5f.ti-arm-clang.release.lib
+                -lboard.awr294x.r5f.ti-arm-clang.release.lib
+                -lsdl.awr294x.r5f.ti-arm-clang.release.lib
+                -lmmwavelink_r5f.lib
+                -llibc.a
+                -llibsysbm.a
+            "
+        ></configuration>
+        <pathVariable name="MCU_PLUS_SDK_PATH" path="${COM_TI_MCU_PLUS_SDK_AWR294X_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_SDK_INSTALL_PATH" path= "${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_AWR294X_DFP_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}/../mmwave_dfp_02_04_09_01" scope="project" />
+
+        <file path="safety_application.c" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="MSS/main.c" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="MSS/mss_diagnostics.c" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_test.c" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_test.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_test_monitoring.c" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_test_monitoring.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_testcase_config.c" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_testcase_config.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/link_testcase_setting.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/mmwavelink.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="include/mmwavelink_test_common.h" targetDirectory="include" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="MSS/linker.cmd" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="MSS/example.syscfg" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="${MCU_PLUS_SDK_PATH}/docs/api_guide_awr294x/EXAMPLES_safety_application.html"
+                openOnCreation="false" excludeFromBuild="false" targetName="README.html" action="link">
+        </file>
+        <file path="MSS/syscfg_c.rov.xs" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+        <file path="MSS/makefile_ccs_bootimage_gen" openOnCreation="false" excludeFromBuild="false" action="copy">
+        </file>
+    </project>
+</projectSpec>

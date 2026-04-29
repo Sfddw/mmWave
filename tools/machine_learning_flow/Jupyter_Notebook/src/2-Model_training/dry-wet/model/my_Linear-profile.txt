@@ -1,0 +1,12 @@
+Name                     Type                Forward_MACs    FPercent    Memory    MPercent    Params    PPercent    InShape    OutShape
+-----------------------  ------------------  --------------  ----------  --------  ----------  --------  ----------  ---------  ----------
+/bn1/BatchNormalization  BatchNormalization  1,705           16.23%      1,100     4.14%       220       3.49%       1x55       1x55
+/fc1/Gemm                Gemm                3,584           34.11%      14,592    54.89%      3,584     56.88%      1x55       1x64
+/relu/Relu               Relu                64              0.61%       256       0.96%       0         0.00%       1x64       1x64
+/bn2/BatchNormalization  BatchNormalization  1,984           18.88%      1,280     4.81%       256       4.06%       1x64       1x64
+/fc2/Gemm                Gemm                2,080           19.80%      8,448     31.78%      2,080     33.01%      1x64       1x32
+/relu_1/Relu             Relu                32              0.30%       128       0.48%       0         0.00%       1x32       1x32
+/bn3/BatchNormalization  BatchNormalization  992             9.44%       640       2.41%       128       2.03%       1x32       1x32
+/fc3/Gemm                Gemm                33              0.31%       136       0.51%       33        0.52%       1x32       1x1
+/Sigmoid                 Sigmoid             32              0.30%       4         0.02%       0         0.00%       1x1        1x1
+Total                    _                   10,506          100%        26,584    100%        6,301     100%        _          _

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectSpec>
+    <applicability>
+        <when>
+            <context
+                deviceFamily="C6000"
+                deviceId="TMS320C66XX.AWR2944"
+            />
+        </when>
+    </applicability>
+
+    <!-- Project Settings -->
+    <project
+        title="awr2944_corner_radar_dss"
+        name = "awr2944_corner_radar_dss"
+        products="sysconfig:1.22.0;com.ti.MCU_PLUS_SDK_AWR294X:10.0.0.07;com.ti.MMWAVE_MCUPLUS_SDK:4.7.0.01"
+        configurations="
+            Debug,
+            Release,
+        "
+        connection="TIXDS110_Connection.xml"
+        toolChain="TI"
+        cgtVersion="8.3.12"
+        device="TMS320C66XX.AWR2944"
+        deviceCore="C66xx_DSP"
+        ignoreDefaultDeviceSettings="true"
+        ignoreDefaultCCSSettings="true"
+        endianness="little"
+        outputFormat="ELF"
+        outputType="executable"
+
+        compilerBuildOptions="
+            -I${CG_TOOL_ROOT}/include
+            -I${C66x_MATHLIB_INSTALL_PATH}/packages
+            -I${C66x_DSPLIB_INSTALL_PATH}/packages
+            -I${MCU_PLUS_SDK_PATH}/source
+            -I${MCU_PLUS_SDK_PATH}/source/kernel/freertos/FreeRTOS-Kernel/include
+            -I${MCU_PLUS_SDK_PATH}/source/kernel/freertos/portable/TI_CGT/DSP_C66
+            -I${MCU_PLUS_SDK_PATH}/source/kernel/freertos/config/awr294x/c66
+            -I${MMWAVE_SDK_INSTALL_PATH}
+            -I${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpc/objectdetection/objdethwaDDMA/src
+            -I${MMWAVE_AWR294X_DFP_INSTALL_PATH}
+            -I${PROJECT_LOC}
+            -I${PROJECT_LOC}/dss
+            -I${PROJECT_LOC}/dss/dssgenerated
+            -I${PROJECT_LOC}/demo/awr2944
+            -mv6600
+            --abi=eabi
+            -q
+            -mi10
+            -mo
+            -pden
+            -pds=238
+            -pds=880
+            -pds1110
+             --gcc -g -O3 -mf3 -mo
+            --emit_warnings_as_errors
+            --define=SUBSYS_DSS
+            --define=_LITTLE_ENDIAN
+            --display_error_number
+            --define=DebugP_ASSERT_ENABLED
+            --diag_warning=225
+            --diag_wrap=off
+            --preproc_with_compile
+            --define=DRIVERS_RADAR_HWA_V2
+            --define=DebugP_LOG_ENABLED
+            -DMMWDEMO_DDM
+            -DMMWAVELINK_ON_MSS
+            -DAPP_RESOURCE_FILE=&apos;&lt;&apos;ti/demo/awr294x/mmw/mmw_resDDM.h&apos;&gt;&apos;
+            -DSOC_AWR2944
+            -DSOC_AWR294X
+        "
+        linkerBuildOptions="
+            -i${MCU_PLUS_SDK_PATH}/source/board/lib
+            -i${MCU_PLUS_SDK_PATH}/source/kernel/freertos/lib
+            -i${MCU_PLUS_SDK_PATH}/source/drivers/lib
+            -i${MCU_PLUS_SDK_PATH}/source/sdl/lib
+            -i${CG_TOOL_ROOT}/lib
+            -i${MMWAVE_AWR294X_DFP_INSTALL_PATH}/ti/control/mmwavelink/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/utils/mathutils/lib
+            -i${C66x_MATHLIB_INSTALL_PATH}/packages/ti/mathlib/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpedma/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/utils/hsiheader/lib
+            -i${C66x_DSPLIB_INSTALL_PATH}/packages/ti/dsplib/lib
+            -i${PROJECT_LOC}
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/rangeprocDDMA/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/rangecfarprocDDMA/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/dopplerprocDDMA/lib
+            -mv6600
+            -g 
+            -m=corner_radar_awr2944_dss.${ConfigName}.map
+            --diag_warning=225
+            --diag_wrap=off
+            --reread_libs
+            --warn_sections
+            --display_error_number
+            --emit_warnings_as_errors
+            --rom_model
+            --diag_error=10015
+            -x
+            -o ${ProjName}.xe66
+            -llibmathutils.ae66 -llibrangeproc_hwa_ddma_awr2944.ae66 -llibdopplerproc_hwa_ddma_awr2944.ae66 -llibdpedma_hwa_awr2944.ae66 -lmathlib.ae66 -ldsplib.ae66 -llibrangecfarproc_hwa_ddma_awr2944.ae66 -llibhsiheader_awr2944.ae66 -lmmwavelink_c66.lib 
+        "
+
+        preannouncebuildStep="Deleting old out files"
+        preBuildStep = "${CCE_INSTALL_ROOT}/utils/cygwin/rm -f ${CCS_PROJECT_DIR}/${ConfigName}/dss_strip.xe66;
+                        ${SYSCONFIG_TOOL_ROOT}/nodejs/node ${SYSCONFIG_TOOL_ROOT}/dist/cli.js --product ${COM_TI_MCU_PLUS_SDK_AWR294X_INSTALL_DIR}/.metadata/product.json --script ../../awr2944_corner_radar_mss/mss/mss.syscfg --context r5fss0-0 --output ../../awr2944_corner_radar_mss/mss/mssgenerated/ --script ../dss/dss.syscfg --context c66ss0 --output ../dss/dssgenerated/;
+                        "
+        postannouncebuildStep="Preparing RPRC format image"
+        postBuildStep="${CCE_INSTALL_ROOT}/utils/cygwin/rm -f ${CCS_PROJECT_DIR}/${ConfigName}/dss_strip.rprc;
+                        ${CG_TOOL_ROOT}/bin/strip6x -p ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}.xe66 -o=${CCS_PROJECT_DIR}/${ConfigName}/dss_strip.xe66;
+                        ${SYSCONFIG_TOOL_ROOT}/nodejs/node.exe ${COM_TI_MCU_PLUS_SDK_AWR294X_INSTALL_DIR}/tools/boot/out2rprc/elf2rprc.js ${CCS_PROJECT_DIR}/${ConfigName}/dss_strip.xe66;"
+
+
+        enableSysConfigTool="true"
+        sysConfigBuildOptions="
+            -o ${PROJECT_LOC}/dss/dssgenerated --context c66ss0 --part Default --package ETS 
+        "
+
+        description="High-End Corner Radar AWR2944 FREERTOS project">
+
+        <!-- Project Configurations -->
+        <configuration name="Debug"
+            compilerBuildOptions="
+                -o3
+            "
+            linkerBuildOptions="
+                -lfreertos.awr294x.c66.ti-c6000.release.lib
+                -ldrivers.awr294x.c66.ti-c6000.release.lib
+                -lboard.awr294x.c66.ti-c6000.release.lib
+                -lsdl.awr294x.c66.ti-c6000.release.lib
+                -llibc.a
+            "
+        ></configuration>
+        <configuration name="Release"
+            compilerBuildOptions="
+                -o3
+            "
+            linkerBuildOptions="
+                -lfreertos.awr294x.c66.ti-c6000.release.lib
+                -ldrivers.awr294x.c66.ti-c6000.release.lib
+                -lboard.awr294x.c66.ti-c6000.release.lib
+                -lsdl.awr294x.c66.ti-c6000.release.lib
+                -llibc.a
+            "
+        ></configuration>
+
+        <!-- Project path variables -->
+        <pathVariable name="MCU_PLUS_SDK_PATH" path="${COM_TI_MCU_PLUS_SDK_AWR294X_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_SDK_INSTALL_PATH" path= "${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_AWR294X_DFP_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}/../mmwave_dfp_02_04_17_00" scope="project" />
+        <pathVariable name="C66x_DSPLIB_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}/../dsplib_c66x_3_4_0_0" scope="project" />
+        <pathVariable name="C66x_MATHLIB_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}/../mathlib_c66x_3_1_2_1" scope="project" />
+        
+        <!-- Project files -->
+        <file path="demo/awr2944/dss/dss_main.c" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/mmw_dss.h" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/data_path.c" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/dss_ecc_esm_init.c" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/ecc_dss.h" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/mmw_dss_linker.cmd" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/dss/dss.syscfg" targetDirectory="dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+
+        <file path="demo/awr2944/mmw_resDDM.h" targetDirectory="demo/awr2944" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="datapath/dpc/objdethwaDDMA/src/objectdetection.c" targetDirectory="datapath/dpc/objdethwaDDMA/src/" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="datapath/dpc/objdethwaDDMA/src/cossintable.c" targetDirectory="datapath/dpc/objdethwaDDMA/src/" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="datapath/dpc/objdethwaDDMA/objectdetection.h" targetDirectory="datapath/dpc/objdethwaDDMA" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="datapath/dpc/objdethwaDDMA/include/objectdetectioninternal.h" targetDirectory="datapath/dpc/objdethwaDDMA/include" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+
+        <file path="demo/awr2944/common/chirp_design_HECR.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_common.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_common.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_load_params.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_link_config.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_link_config.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_link_osal.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_link_mon.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_link_mon.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_config.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_output.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_lvds_stream.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="demo/awr2944/common/mmw_lvds_stream.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="demo/awr2944/common/dpl_interface.c" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/awr2944/common/dpl_interface.h" targetDirectory="demo/awr2944/common" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+
+        <file path="demo/utils/mmwdemo_rfparserDDMA.c" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="true" action="copy"></file>
+        <file path="demo/utils/mmwdemo_rfparser.h" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/utils/mmwdemo_adcconfig.c" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/utils/mmwdemo_adcconfig.h" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/utils/mmwdemo_monitor.c" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/utils/mmwdemo_monitor.h" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="demo/utils/mmwdemo_error.h" targetDirectory="demo/utils" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+
+        <file path="demo/awr2944/dss/c66x_linker.cmd" targetDirectory="demo/awr2944/dss" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        
+        <file path="alg/gtrack/gtrack.h" targetDirectory="alg/gtrack" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+        <file path="alg/gtrack/include/gtrack_3d.h" targetDirectory="alg/gtrack/include" openOnCreation="false" excludeFromBuild="false" action="copy"></file>
+    </project>
+</projectSpec>

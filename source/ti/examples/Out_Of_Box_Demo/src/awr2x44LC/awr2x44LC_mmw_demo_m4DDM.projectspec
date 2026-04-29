@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectSpec>
+    <applicability>
+        <when>
+            <context
+                deviceFamily="ARM"
+                deviceId="Cortex M.AWR2X44P"
+            />
+        </when>
+    </applicability>
+
+    <project
+        title="out_of_box_2x44LC_dss_cm4"
+        name = "out_of_box_2x44LC_dss_cm4"
+        products="sysconfig:1.23.0;com.ti.MCU_PLUS_SDK_AWR2X44P:10.01.00.03;com.ti.MMWAVE_MCUPLUS_SDK:04.07.01.01"
+        configurations="
+            Debug,
+            Release,
+        "
+        connection="TIXDS110_Connection.xml"
+        toolChain="TICLANG"
+        cgtVersion="3.2.0.LTS"
+        device="Cortex M.AWR2X44P"
+        deviceCore="Cortex_m4_1"
+        ignoreDefaultDeviceSettings="true"
+        ignoreDefaultCCSSettings="true"
+        endianness="little"
+        outputFormat="ELF"
+        outputType="executable"
+
+        compilerBuildOptions="
+            -I${CG_TOOL_ROOT}/include/c
+            -I${MCU_PLUS_SDK_PATH}/source
+            -I${MMWAVE_SDK_INSTALL_PATH}
+            -I${MMWAVE_AWR294X_DFP_INSTALL_PATH}
+            -I${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpc/objectdetection/objdethwaDDMA/src
+            -I${PROJECT_LOC}
+            -I${PROJECT_LOC}/dss_cm4
+            -I${PROJECT_ROOT}/dss_cm4/m4generated
+            -mcpu=cortex-m4 
+            -mfloat-abi=soft 
+            -mlittle-endian 
+            -mthumb 
+            -Wall 
+            -Werror 
+            -g
+            -Os
+            -Oz 
+            -Wno-gnu-variable-sized-type-not-at-end 
+            -Wno-unused-function 
+            -DDebugP_LOG_ENABLED=0
+            -DDebugP_ASSERT_ENABLED=0
+            -DMMWDEMO_DDM
+            -DSOC_AWR2x44LC
+            -DMSS_AOA_ENABLED=1
+            -DSOC_AWR2X44P
+            -DMMWAVE_SDK_DEVICE=awr2x44P
+            -D_LITTLE_ENDIAN
+            -DSUBSYS_M4
+            -DAPP_RESOURCE_FILE=&apos;&lt;&apos;ti/demo/awr2x44P/mmw_ddm/mmw_resDDM.h&apos;&gt;&apos;
+        "
+        linkerBuildOptions="
+            -i${MCU_PLUS_SDK_PATH}/source/kernel/nortos/lib
+            -i${MCU_PLUS_SDK_PATH}/source/drivers/lib
+            -i${CG_TOOL_ROOT}/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/utils/mathutils/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/rangecfarprocDDMA/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/rangeprocDDMA/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpu/dopplerprocDDMA/lib
+            -i${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpedma/lib
+            -i${PROJECT_LOC}
+            -i${PROJECT_LOC}/dss_cm4/m4generated
+            -g 
+            -O3
+            -Os
+            -m=${ProjName}.${ConfigName}.ma
+            --reread_libs
+            --zero_init=on
+            --use_memset=fast
+            --use_memcpy=fast
+            --define=MSS_AOA_ENABLED=1
+            --emit_warnings_as_errors
+            --ram_model
+            --diag_error=10015
+            -o ${ProjName}.xem4
+            -llibmathutils.aem4 -llibrangeproc_hwa_ddma_awr2x44P.aem4 -llibdopplerproc_hwa_ddma_awr2x44P.aem4 -llibdpedma_hwa_awr2x44P.aem4 -llibrangecfarproc_hwa_ddma_awr2x44P.aem4
+        "
+        preannouncebuildStep="Deleting old out file"
+        preBuildStep="${CCE_INSTALL_ROOT}/utils/cygwin/rm -f ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}.rprc;
+                    ${SYSCONFIG_TOOL_ROOT}/nodejs/node ${SYSCONFIG_TOOL_ROOT}/dist/cli.js --product ${COM_TI_MCU_PLUS_SDK_AWR2X44P_INSTALL_DIR}/.metadata/product.json --script ../dss_cm4/dss_cm4_awr2x44LC.syscfg --context m4ss0-1 --output  ../dss_cm4/m4generated --script ../../out_of_box_2x44LC_mss/mss/mss_awr2x44LC.syscfg --context r5fss0-0 --output ../../out_of_box_2x44p_mss/mss/mssgenerated/;
+                    "
+        postannouncebuildStep="Preparing RPRC format image"
+        postBuildStep="${CCE_INSTALL_ROOT}/utils/cygwin/rm -f ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}_strip.xem4;
+                    ${CG_TOOL_ROOT}/bin/tiarmstrip -p ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}.xem4 -o=${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}_strip.xem4;
+                    ${CCE_INSTALL_ROOT}/utils/cygwin/rm -f ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}_strip.rprc;
+                    ${SYSCONFIG_TOOL_ROOT}/nodejs/node.exe  ${COM_TI_MCU_PLUS_SDK_AWR2X44P_INSTALL_DIR}/tools/boot/out2rprc/elf2rprc.js ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}_strip.xem4;
+                    ${CCE_INSTALL_ROOT}/utils/cygwin/mv ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}_strip.rprc ${CCS_PROJECT_DIR}/${ConfigName}/${ProjName}.rprc;
+                    "
+
+        enableSysConfigTool="true"
+        sysConfigBuildOptions="
+            --context m4ss0-1 --part Default --package ETS --output ${PROJECT_ROOT}\dss_cm4\m4generated
+        "
+
+        description="Out Of Box 2X44P M4">
+
+        <configuration name="Debug"
+            compilerBuildOptions="
+                -D_DEBUG_=1
+            "
+            linkerBuildOptions="
+                -ldrivers.awr2x44p.m4.ti-arm-clang.release.lib
+                -lnortos.awr2x44p.m4.ti-arm-clang.release.lib
+                -llibc.a
+                -llibsysbm.a
+            "
+        ></configuration>
+        <configuration name="Release"
+            compilerBuildOptions="
+                -Os
+            "
+            linkerBuildOptions="
+                -ldrivers.awr2x44p.m4.ti-arm-clang.release.lib
+                -lnortos.awr2x44p.m4.ti-arm-clang.release.lib
+                -llibc.a
+                -llibsysbm.a
+            "
+        ></configuration>
+        <pathVariable name="MCU_PLUS_SDK_PATH" path="${COM_TI_MCU_PLUS_SDK_AWR2X44P_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_SDK_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}" scope="project" />
+        <pathVariable name="MMWAVE_AWR294X_DFP_INSTALL_PATH" path="${COM_TI_MMWAVE_MCUPLUS_SDK_INSTALL_DIR}/../mmwave_dfp_02_04_17_01" scope="project" />
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/demo/awr2x44p/mmw_ddm/dss_cm4/dss_cm4_main.c" targetDirectory="dss_cm4" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/demo/awr2x44p/mmw_ddm/dss_cm4/mmw_dss_cm4.h" targetDirectory="dss_cm4" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/demo/awr2x44p/mmw_ddm/mmw_resDDM.h" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/datapath/dpc/objectdetection/objdethwaDDMA/src/objectdetection.c" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/platform/awr2x44x/awr2x44LC/m4_linker.cmd" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/demo/awr2x44p/mmw_ddm/dss_cm4/mmw_dss_cm4_linker.cmd"  targetDirectory="dss_cm4" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+        <file path="${MMWAVE_SDK_INSTALL_PATH}/ti/demo/awr2x44p/mmw_ddm/dss_cm4/dss_cm4_awr2x44LC.syscfg"  targetDirectory="dss_cm4" openOnCreation="false" excludeFromBuild="false" action="copy"/>
+    </project>
+</projectSpec>

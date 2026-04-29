@@ -1,0 +1,3403 @@
+{
+    "cfg": [
+        "% SDK Parameters\n",
+        "% See the SDK user's guide for more information\n",
+        "% \"C:\\ti\\mmwave_sdk_[VER]\\docs\\mmwave_sdk_user_guide.pdf\"\n",
+        "sensorStop\n",
+        "flushCfg\n",
+        "pmicCfg 1 1\n",
+        "dfeDataOutputMode 1\n",
+        "channelCfg 15 7 0\n",
+        "adcCfg 2 1\n",
+        "adcbufCfg -1 0 1 1 1\n",
+        "lowPower 0 0\n",
+        "%\n",
+        "% Detection Layer Parameters\n",
+        "% See the Detection Layer Tuning Guide for more information\n",
+        "% \"<RADAR_TOOLBOX_INSTALL_DIR>\\source\\ti\\examples\\People_Tracking\\docs\\IWR6843_People_Tracking_PDFs\\3D_people_tracking_detection_layer_tuning_guide.pdf\"\n",
+        "profileCfg 0 60.75 30.00 1.00 10.00 0 0 200.0 1   96 10785.00 2 1 36 \n",
+        "chirpCfg 0 0 0 0 0 0 0 5\n",
+        "chirpCfg 1 1 0 0 0 0 0 2\n",
+        "chirpCfg 2 2 0 0 0 0 0 5\n",
+        "frameCfg 0 2 48 0 90.00 1 0\n",
+        "dynamicRACfarCfg -1 4 4 2 2 8 12 4 12 5.00 8.00 0.40 1 1\n",
+        "staticRACfarCfg -1 6 2 2 2 8 8 6 4 8.00 15.00 0.30 0 0\n",
+        "dynamicRangeAngleCfg -1 0.75 0.0010 1 0\n",
+        "dynamic2DAngleCfg -1 1.5 0.0300 1 0 1 0.30 0.85 8.00\n",
+        "staticRangeAngleCfg -1 0 8 8\n",
+        "fineMotionCfg -1 1\n",
+        "bpmCfg -1 1 0 2\n",
+        "antGeometry0 0 -1 -2 -3 -2 -3 -4 -5 -4 -5 -6 -7\n",
+        "antGeometry1 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1\n",
+        "antPhaseRot 1 1 1 1 1 1 1 1 1 1 1 1\n",
+        "fovCfg -1 70.0 20.0\n",
+        "compRangeBiasAndRxChanPhase 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0\n",
+        "%\n",
+        "% Tracker Layer Parameters\n",
+        "% See the Tracking Layer Tuning Guide for more information\n",
+        "% \"C:\\ti\\radar_toolbox_[VER]\\source\\ti\\examples\\People_Tracking\\docs\\IWR6843_People_Tracking_PDFs\\3D_people_tracking_tracker_layer_tuning_guide.pdf\" \n",
+        "staticBoundaryBox -3 3 0.3 5.5 0 3\n",
+        "boundaryBox -4 4 0.5 6 0 3\n",
+        "sensorPosition 2 0 15\n",
+        "gatingParam 3 2 2 2 10\n",
+        "stateParam 3 3 12 215 50 6000\n",
+        "allocationParam 20 100 0.1 20 0.5 20\n",
+        "trackingCfg 1 2 800 1 46 96 90\n",
+        "presenceBoundaryBox -3 3 0.3 5.5 0 3\n",
+        "maxAcceleration 0.1 0.1 0.1\n",
+        "%\n",
+        "% Vital Sign Parameters\n",
+        "% See the 3D People Counting with Vital Sign User's Guide for more information\n",
+        "% \n",
+        "vitalsign 15 300\n",
+        "VSRangeIdxCfg 0 21\n",
+        "%\n",
+        "% Start the Sensor\n",
+        "%\n",
+        "sensorStart\n"
+    ],
+    "demo": "Vital Signs with People Tracking",
+    "device": "xWR6843",
+    "data": [
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 501,
+                "pointCloud": [
+                    [
+                        0.5098805603214752,
+                        4.449817007652124,
+                        2.2689262448416527,
+                        0.0,
+                        7.35999983549118,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 1,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627258508.1865
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 502,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    255.0
+                ]
+            },
+            "timestamp": 1773627258596.3818
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 503,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627258685.8787
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 504,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627258776.2617
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 505,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627258866.0852
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 506,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627258955.8242
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 507,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259046.4128
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 508,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259136.6375
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 509,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259226.0376
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 510,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259316.089
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 511,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259408.158
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 512,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.025442995131015778,
+                    "heartRate": 66.96399688720703,
+                    "breathRate": 11.718700408935547,
+                    "heartWaveform": [
+                        -0.28798192739486694,
+                        -0.47267594933509827,
+                        -0.11851897835731506,
+                        0.142863929271698,
+                        -0.05679628252983093,
+                        0.14668573439121246,
+                        0.2348533570766449,
+                        0.027291595935821533,
+                        -0.018930792808532715,
+                        -0.16520684957504272,
+                        -0.2313867211341858,
+                        0.02392849326133728,
+                        0.2544413208961487,
+                        0.02274779975414276,
+                        -0.11326062679290771
+                    ],
+                    "breathWaveform": [
+                        0.09809243679046631,
+                        0.05756247043609619,
+                        0.06272614002227783,
+                        0.026118874549865723,
+                        0.007579803466796875,
+                        -0.001947641372680664,
+                        -0.05078625679016113,
+                        -0.05863296985626221,
+                        -0.0467909574508667,
+                        -0.041420817375183105,
+                        -0.06277632713317871,
+                        -0.050475478172302246,
+                        -0.05061304569244385,
+                        -0.061598896980285645,
+                        -0.038848042488098145
+                    ]
+                }
+            },
+            "timestamp": 1773627259532.199
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 513,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259586.5928
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 514,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259676.8596
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 515,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        1.5475430117293e-311,
+                        1.547414358806e-311,
+                        6.896486320667e-312,
+                        5.304989477e-315
+                    ]
+                ]
+            },
+            "timestamp": 1773627259766.393
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 516,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259856.1985
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 517,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627259946.6062
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 518,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260035.8516
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 519,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        1.5475436973976e-311,
+                        1.5475436973976e-311,
+                        1.5475436973976e-311,
+                        1.5475436973976e-311
+                    ]
+                ]
+            },
+            "timestamp": 1773627260126.9958
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 520,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260216.353
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 521,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260305.97
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 522,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260398.4563
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 523,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260486.3953
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 524,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260575.9602
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 525,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260667.009
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 526,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260756.302
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 527,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627260846.8655
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 528,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.07239720970392227,
+                    "heartRate": 61.94169998168945,
+                    "breathRate": 11.718700408935547,
+                    "heartWaveform": [
+                        0.23808735609054565,
+                        0.8700307607650757,
+                        0.06780678033828735,
+                        -0.6232685446739197,
+                        -0.2797478139400482,
+                        0.1836220920085907,
+                        0.24481746554374695,
+                        0.1450086534023285,
+                        -0.24039050936698914,
+                        -0.004409998655319214,
+                        0.4685494303703308,
+                        0.09309864044189453,
+                        -0.8177444338798523,
+                        -0.5329828262329102,
+                        0.5017518997192383
+                    ],
+                    "breathWaveform": [
+                        -0.5633788108825684,
+                        -0.5892802476882935,
+                        -0.4991427958011627,
+                        -0.34582674503326416,
+                        -0.19854307174682617,
+                        -0.08708882331848145,
+                        0.0303194522857666,
+                        0.00226593017578125,
+                        -0.157623291015625,
+                        -0.3575570583343506,
+                        -0.4440193176269531,
+                        -0.35729026794433594,
+                        -0.26984381675720215,
+                        -0.045302391052246094,
+                        0.11212491989135742
+                    ]
+                }
+            },
+            "timestamp": 1773627260972.3552
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 529,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261026.4753
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 530,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261116.4863
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 531,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261206.4111
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 532,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261296.6555
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 533,
+                "pointCloud": [
+                    [
+                        0.5521402601610526,
+                        4.444687798330484,
+                        2.2703006123371963,
+                        0.0,
+                        8.51999980956316,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 1,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261388.851
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 534,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    255.0
+                ]
+            },
+            "timestamp": 1773627261476.4133
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 535,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261566.5566
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 536,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261656.6948
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 537,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261746.4463
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 538,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261836.2578
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 539,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627261926.1687
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 540,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        4.450334456011484e-308,
+                        1.0569550696974738e-307,
+                        1.1682087626746418e-307,
+                        1.0361525e-317
+                    ]
+                ]
+            },
+            "timestamp": 1773627262016.1956
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 541,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262106.8972
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 542,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262196.127
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 543,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262289.049
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 544,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.10556618124246597,
+                    "heartRate": 61.94169998168945,
+                    "breathRate": 16.740999221801758,
+                    "heartWaveform": [
+                        0.02597770094871521,
+                        0.1498672366142273,
+                        0.17364275455474854,
+                        -0.2723352909088135,
+                        0.18718481063842773,
+                        0.17448961734771729,
+                        -0.5372026562690735,
+                        -0.11986294388771057,
+                        0.7780117988586426,
+                        0.21737509965896606,
+                        -1.3039038181304932,
+                        -0.3962061405181885,
+                        1.3394352197647095,
+                        0.6901587247848511,
+                        -0.8314951658248901
+                    ],
+                    "breathWaveform": [
+                        0.16937243938446045,
+                        0.17087209224700928,
+                        0.06293272972106934,
+                        -0.05544734001159668,
+                        -0.09395873546600342,
+                        -0.19658029079437256,
+                        -0.33271682262420654,
+                        -0.42105913162231445,
+                        -0.18029427528381348,
+                        0.10815143585205078,
+                        0.3141312599182129,
+                        0.4776482582092285,
+                        0.6723878383636475,
+                        0.789870023727417,
+                        0.7335970401763916
+                    ]
+                }
+            },
+            "timestamp": 1773627262412.489
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 545,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262466.2993
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 546,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262556.7825
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 547,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        7.788216862860035e-308,
+                        1.3350859068694144e-307,
+                        2.7813423247853593e-308,
+                        0.0
+                    ]
+                ]
+            },
+            "timestamp": 1773627262646.3728
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 548,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262736.3782
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 549,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262826.965
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 550,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627262916.2625
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 551,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263006.8489
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 552,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263095.9448
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 553,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        8.004168123521e-311,
+                        1.0,
+                        1.5473563659733e-311,
+                        3.3951932656e-313
+                    ]
+                ]
+            },
+            "timestamp": 1773627263185.933
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 554,
+                "pointCloud": [
+                    [
+                        0.1058949191892109,
+                        1.4353105424221149,
+                        1.5212509071125802,
+                        0.0,
+                        11.639999739825726,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 1,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263279.508
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 555,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    255.0
+                ]
+            },
+            "timestamp": 1773627263366.7544
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 556,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            },
+            "timestamp": 1773627263456.122
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 557,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263546.1553
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 558,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        -3.932458016812653e+307,
+                        -3.932458016845353e+307,
+                        -3.932458016845353e+307,
+                        -3.932458016845353e+307
+                    ]
+                ]
+            },
+            "timestamp": 1773627263636.1396
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 559,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263726.99
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 560,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.16313380002975464,
+                    "heartRate": 61.94169998168945,
+                    "breathRate": 8.370499610900879,
+                    "heartWaveform": [
+                        0.014101386070251465,
+                        -0.5954896211624146,
+                        -0.20250436663627625,
+                        0.5567046403884888,
+                        0.3852655589580536,
+                        -0.5875729322433472,
+                        -0.5018657445907593,
+                        0.4877782464027405,
+                        0.5044085383415222,
+                        -0.34061431884765625,
+                        -0.3708176612854004,
+                        0.5437312126159668,
+                        0.3986998498439789,
+                        -0.4794575572013855,
+                        -0.6527287364006042
+                    ],
+                    "breathWaveform": [
+                        -0.5144932270050049,
+                        -0.6660599708557129,
+                        -0.7784119844436646,
+                        -0.7135233879089355,
+                        -0.4820213317871094,
+                        -0.22837257385253906,
+                        0.051016807556152344,
+                        0.38146257400512695,
+                        0.6455988883972168,
+                        0.7130515575408936,
+                        0.6018459796905518,
+                        0.4548289179801941,
+                        0.28408822417259216,
+                        0.1730862557888031,
+                        -0.08066004514694214
+                    ]
+                }
+            },
+            "timestamp": 1773627263852.3647
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 561,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263906.4612
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 562,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627263996.4106
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 563,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264087.0337
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 564,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264177.0254
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 565,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        -7.0623675433734e-311,
+                        NaN,
+                        1.547413486539e-311
+                    ]
+                ]
+            },
+            "timestamp": 1773627264269.9954
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 566,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264356.7498
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 567,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264446.7412
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 568,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264537.1833
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 569,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264627.1294
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 570,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264716.9915
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 571,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264806.5854
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 572,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        -3.933008772470262e+307,
+                        NaN,
+                        NaN,
+                        NaN
+                    ]
+                ]
+            },
+            "timestamp": 1773627264896.7473
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 573,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627264986.91
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 574,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        NaN,
+                        NaN,
+                        -3.9324558748295233e+307,
+                        -3.932458016845353e+307
+                    ]
+                ]
+            },
+            "timestamp": 1773627265076.6675
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 575,
+                "pointCloud": [
+                    [
+                        0.09470050141215774,
+                        1.5104649400415024,
+                        1.546207407417234,
+                        0.0,
+                        7.879999823868275,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 1,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265168.8013
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 576,
+                "pointCloud": [
+                    [
+                        0.09470050141215774,
+                        1.5104649400415024,
+                        1.546207407417234,
+                        0.0,
+                        7.879999823868275,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 1,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    255.0
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.17305195331573486,
+                    "heartRate": 60.267601013183594,
+                    "breathRate": 13.392800331115723,
+                    "heartWaveform": [
+                        -0.6962009072303772,
+                        -0.8074488043785095,
+                        -0.11389660835266113,
+                        0.7986075282096863,
+                        0.6341724395751953,
+                        -0.11820065975189209,
+                        0.05546283721923828,
+                        0.0030455589294433594,
+                        -0.5969210863113403,
+                        -0.6789230108261108,
+                        -0.04685509204864502,
+                        1.0667176246643066,
+                        0.6940526366233826,
+                        -0.7149621248245239,
+                        -0.5649457573890686
+                    ],
+                    "breathWaveform": [
+                        0.3991217613220215,
+                        0.7115442752838135,
+                        0.9723203182220459,
+                        1.1023629903793335,
+                        1.0129977464675903,
+                        0.7515019178390503,
+                        0.47949695587158203,
+                        0.21391558647155762,
+                        0.0370943546295166,
+                        -0.2559633255004883,
+                        -0.47847938537597656,
+                        -0.5185104608535767,
+                        -0.468467116355896,
+                        -0.36272597312927246,
+                        -0.2507765293121338
+                    ]
+                }
+            },
+            "timestamp": 1773627265292.1077
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 577,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    255.0
+                ]
+            },
+            "timestamp": 1773627265347.383
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 578,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265438.3809
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 579,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265526.9646
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 580,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265616.0059
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 581,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265706.3757
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 582,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265796.4072
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 583,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627265886.3276
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 584,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        5e-324,
+                        5.395e-321,
+                        0.0,
+                        1.5473563660997e-311
+                    ]
+                ]
+            },
+            "timestamp": 1773627265976.2788
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 585,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266067.042
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 586,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            },
+            "timestamp": 1773627266158.8433
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 587,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266247.0493
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 588,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266336.9973
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 589,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266427.4448
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 590,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        NaN,
+                        NaN,
+                        NaN,
+                        -4.522880691079526e+307
+                    ]
+                ]
+            },
+            "timestamp": 1773627266516.2578
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 591,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        4.450576367158157e-308,
+                        1.1126170568611754e-306,
+                        4.450635782586998e-308,
+                        1.9582075959658998e-306
+                    ]
+                ]
+            },
+            "timestamp": 1773627266606.5383
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 592,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "vitals": {
+                    "id": 0,
+                    "rangeBin": 17,
+                    "breathDeviation": 0.11021017283201218,
+                    "heartRate": 50.222999572753906,
+                    "breathRate": 13.392800331115723,
+                    "heartWaveform": [
+                        -0.6196736097335815,
+                        0.5399280190467834,
+                        0.34648653864860535,
+                        -0.3899226784706116,
+                        -0.449341744184494,
+                        -0.09945297241210938,
+                        0.7775982618331909,
+                        0.4997935891151428,
+                        -0.7394531965255737,
+                        -0.5329546928405762,
+                        0.32249799370765686,
+                        0.3720223009586334,
+                        -0.11075501143932343,
+                        -0.09342343360185623,
+                        0.23116500675678253
+                    ],
+                    "breathWaveform": [
+                        0.57047438621521,
+                        0.3677276372909546,
+                        0.16768574714660645,
+                        0.04586637020111084,
+                        -0.20673143863677979,
+                        -0.4005981683731079,
+                        -0.4265153408050537,
+                        -0.3725506663322449,
+                        -0.26762765645980835,
+                        -0.16219627857208252,
+                        -0.028849244117736816,
+                        0.0724557638168335,
+                        0.11953473091125488,
+                        0.16329437494277954,
+                        0.16327738761901855
+                    ]
+                }
+            },
+            "timestamp": 1773627266732.0537
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 593,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266786.4707
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 594,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266876.9988
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 595,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627266966.467
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 596,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627267056.6501
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 597,
+                "pointCloud": [
+                    [
+                        0.7270876859470812,
+                        6.276514177399816,
+                        2.1263215514769556,
+                        0.0,
+                        7.239999838173389,
+                        0.0,
+                        255.0
+                    ],
+                    [
+                        0.7698831151543627,
+                        6.197501495488005,
+                        2.376896764227249,
+                        0.0,
+                        5.239999882876873,
+                        0.0,
+                        255.0
+                    ]
+                ],
+                "numDetectedPoints": 2,
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        8.42856e-318
+                    ]
+                ]
+            },
+            "timestamp": 1773627267148.5786
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 598,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ],
+                "trackIndexes": [
+                    254.0,
+                    254.0
+                ]
+            },
+            "timestamp": 1773627267236.2485
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 599,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.8974744012899104,
+                        1.7264529819928618,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        4.450334455817207e-308,
+                        9.457013767721137e-308,
+                        1.279461606853492e-307,
+                        1.0361525e-317
+                    ]
+                ]
+            },
+            "timestamp": 1773627267326.392
+        },
+        {
+            "frameData": {
+                "error": 3,
+                "demo": "Vital Signs with People Tracking",
+                "frameNum": 600,
+                "pointCloud": [],
+                "numDetectedTracks": 1,
+                "trackData": [
+                    [
+                        0.0,
+                        -0.4965779483318329,
+                        0.9376928806304932,
+                        -0.031942661851644516,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        3.0,
+                        0.9990212917327881,
+                        0.0,
+                        0.0,
+                        0.0,
+                        2.12199579e-314
+                    ]
+                ]
+            },
+            "timestamp": 1773627267416.6282
+        }
+    ]
+}

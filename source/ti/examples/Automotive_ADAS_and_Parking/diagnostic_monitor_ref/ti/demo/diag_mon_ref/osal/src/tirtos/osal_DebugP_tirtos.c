@@ -1,0 +1,108 @@
+/*
+* Copyright (C) 2024 Texas Instruments Incorporated
+*
+* All rights reserved not granted herein.
+* Limited License.  
+*
+* Texas Instruments Incorporated grants a world-wide, royalty-free, 
+* non-exclusive license under copyrights and patents it now or hereafter 
+* owns or controls to make, have made, use, import, offer to sell and sell ("Utilize")
+* this software subject to the terms herein.  With respect to the foregoing patent 
+* license, such license is granted  solely to the extent that any such patent is necessary 
+* to Utilize the software alone.  The patent license shall not apply to any combinations which 
+* include this software, other than combinations with devices manufactured by or for TI ("TI Devices").  
+* No hardware patent is licensed hereunder.
+*
+* Redistributions must preserve existing copyright notices and reproduce this license (including the 
+* above copyright notice and the disclaimer and (if applicable) source code license limitations below) 
+* in the documentation and/or other materials provided with the distribution
+*
+* Redistribution and use in binary form, without modification, are permitted provided that the following
+* conditions are met:
+*
+*	* No reverse engineering, decompilation, or disassembly of this software is permitted with respect to any 
+*     software provided in binary form.
+*	* any redistribution and use are licensed by TI for use only with TI Devices.
+*	* Nothing shall obligate TI to provide you with source code for the software licensed and provided to you in object code.
+*
+* If software source code is provided to you, modification and redistribution of the source code are permitted 
+* provided that the following conditions are met:
+*
+*   * any redistribution and use of the source code, including any resulting derivative works, are licensed by 
+*     TI for use only with TI Devices.
+*   * any redistribution and use of any object code compiled from the source code and any resulting derivative 
+*     works, are licensed by TI for use only with TI Devices.
+*
+* Neither the name of Texas Instruments Incorporated nor the names of its suppliers may be used to endorse or 
+* promote products derived from this software without specific prior written permission.
+*
+* DISCLAIMER.
+*
+* THIS SOFTWARE IS PROVIDED BY TI AND TI'S LICENSORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, 
+* BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. 
+* IN NO EVENT SHALL TI AND TI'S LICENSORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR 
+* CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, 
+* OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, 
+* OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE 
+* POSSIBILITY OF SUCH DAMAGE.
+*/
+
+/*
+ *  ======== DebugP_tirtos.c ========
+ */
+
+#include <stdint.h>
+#include <stdbool.h>
+#include <stdlib.h>
+
+#include <xdc/runtime/Assert.h>
+#include <xdc/runtime/Diags.h>
+#include <xdc/runtime/Log.h>
+
+/*
+ *  ======== _DebugP_assert ========
+ */
+void _DebugP_assert(int expression, const char *file, int line)
+{
+    if (!expression)
+    {
+        xdc_runtime_Assert_raise__I(Module__MID, file, line, NULL);
+    }
+}
+/*
+ *  ======== DebugP_log0 ========
+ */
+void DebugP_log0(const char *format)
+{
+    Log_print0(Diags_USER1, format);
+}
+
+/*
+ *  ======== DebugP_log1 ========
+ */
+void DebugP_log1(const char *format, uintptr_t p1)
+{
+    Log_print1(Diags_USER1, format, (xdc_IArg)p1);
+}
+
+/*
+ *  ======== DebugP_log2 ========
+ */
+void DebugP_log2(const char *format, uintptr_t p1, uintptr_t p2)
+{
+    Log_print2(Diags_USER1, format, (xdc_IArg)p1, (xdc_IArg)p2);
+}
+/*
+ *  ======== DebugP_log3 ========
+ */
+void DebugP_log3(const char *format, uintptr_t p1, uintptr_t p2, uintptr_t p3)
+{
+    Log_print3(Diags_USER1, format, (xdc_IArg)p1, (xdc_IArg)p2, (xdc_IArg)p3);
+}
+/*
+ *  ======== DebugP_log4 ========
+ */
+void DebugP_log4(const char *format, uintptr_t p1, uintptr_t p2, uintptr_t p3, uintptr_t p4)
+{
+    Log_print4(Diags_USER1, format, (xdc_IArg)p1, (xdc_IArg)p2, (xdc_IArg)p3, (xdc_IArg)p4);
+}

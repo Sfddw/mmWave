@@ -1,0 +1,35 @@
+
+#define WR_MEM_32(addr, data)			*(unsigned int*)(addr) = (unsigned int)(data)
+#define RD_MEM_32(addr)				*(unsigned int*)(addr)
+
+
+
+OnTargetConnect()
+{
+
+}
+
+// To eclipse ROM to RAM
+hotmenu mssEclipse()
+{
+    WR_MEM_32(0xFFFFFF20, 0xADAD00);
+    GEL_TextOut("MSS eclipse DONE!!!");
+
+    //Assert MSS WatchDog
+    WR_MEM_32(0xFFFFFF0C, 0xAD);
+
+    //Reset R4f
+    WR_MEM_32(0xFFFFFF04, 0xAD);
+    GEL_TextOut("MSS R4F reset!!!");
+}
+
+// Set shared memory for demo
+hotmenu mssSetSharedMem()
+{
+    WR_MEM_32(0xFFFFE3CC, 0x10010101);
+	WR_MEM_32(0xFFFFE3B0, 0x00543210);
+	WR_MEM_32(0xFFFFE3BC, 0x00000000);
+	WR_MEM_32(0xFFFFE3C0, 0x00000000);
+	WR_MEM_32(0xFFFFE3A8, 0x000000FF);
+    GEL_TextOut("MSS Shared memory set!!!");
+}

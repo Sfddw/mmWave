@@ -1,0 +1,9 @@
+pip install dpkt==1.9.8
+pip install numpy==2.2.4
+pip install opencv-python==4.11.0.86
+pip install PyOpenGL==3.1.9
+pip install PyQt5==5.15.11
+pip install PyQt5-Qt5==5.15.2
+pip install PyQt5_sip==12.17.0
+pip install pyqtgraph==0.13.7
+pip install pyserial==3.5

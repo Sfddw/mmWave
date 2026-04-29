@@ -1,0 +1,24 @@
+
+#define WR_MEM_32(addr, data)			*(unsigned int*)(addr) = (unsigned int)(data)
+#define RD_MEM_32(addr)				*(unsigned int*)(addr)
+
+
+
+OnTargetConnect()
+{
+
+}
+
+// To eclipse ROM to RAM
+hotmenu mssEclipse()
+{
+    WR_MEM_32(0xFFFFFF20, 0xADAD00);
+    GEL_TextOut("MSS eclipse DONE!!!");
+
+    //Assert MSS WatchDog
+    WR_MEM_32(0xFFFFFF0C, 0xAD);
+
+    //Reset R4f
+    WR_MEM_32(0xFFFFFF04, 0xAD);
+    GEL_TextOut("MSS R4F reset!!!");
+}

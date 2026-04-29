@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Evaluate with mmWave Sensor Experiments</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.2.13/semantic.min.js" integrity="sha256-Bhi6GMQ/72uYZcJXCJ2LToOIcN3+Cx47AZnq/Bw1f7A=" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.2.13/semantic.min.css" integrity="sha256-/Z28yXtfBv/6/alw+yZuODgTbKZm86IKbPE/5kjO/xY=" crossorigin="anonymous" />
+    </head>
+    <body>
+        <div class="ui inverted vertical masthead center aligned segment">
+            <div class="ui text container">
+                <h1 class="ui inverted icon header">
+                    <i class="inverted circular travel icon"></i>
+                    Radar Toolbox for mmWave Sensors
+                </h1>
+                <h3>
+                    <span class="red">Discover</span>
+                    <i class="right chevron icon divider"></i>
+                    <span class="teal">Evaluate</span>
+                    <i class="right chevron icon divider"></i>
+                    <span class="grey">Design</span>
+                </h3>
+            </div>
+        </div>
+        <div class="ui main container vertical segment">
+            <!-- Announcement Banner
+            <div class="ui inverted grid">
+                <div class="sixteen wide column">
+                    <div class="ui icon message">
+                        <i class="close icon"></i>
+                        <i class="announcement icon"></i>
+                        <div class="content">
+                            <div class="header">
+                                What's New
+                            </div>
+                            <ul>
+                                <li>The new <a href="../toolbox_docs/radar_toolbox_release_notes.html"> Mobile Tracker lab</a> brings the functionality of the Group Tracker algorithm to mobile platforms </li>
+                                <li>The new <a href="../toolbox_docs/radar_toolbox_release_notes.html"> mmWave Industrial Visualizer</a> supports visualization of many of our labs in one convenient place </li>
+                                <br />
+                                <br /><strong>See the package <a href="../toolbox_docs/radar_toolbox_release_notes.html">Release Notes</a> for a full list of updates in this Toolbox version</strong>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>-->
+            <a id="featured-content"></a>
+            <h2 class="ui horizontal divider header">
+                Featured Content
+            </h2>
+            <div class="ui four link doubling cards">
+                <a class="card" href="../source/ti/examples/Industrial_and_Personal_Electronics/Pose_And_Fall_Detection/docs/pose_and_fall_user_guide.html">
+                    <img src="../toolbox_docs/images/featured/fallingImage.png"/>
+                    <div class="content">
+                        <div class="header"><b>NEW</b> Example: Pose and Fall Detection</div>                                         
+                        <div class="description">
+                            Provide comfort and confidence with our Pose and Fall Detection example with AI-enabled classification of a person's pose such as walking or falling, quickly and privately
+                        </div>
+                    </div>
+                    <div class="extra content">
+                        <span class="right floated">
+                            Works with <strong>xWRL6432</strong>
+                        </span>
+                    </div>
+                </a>
+                <a class="card" href="../source/ti/examples/Industrial_and_Personal_Electronics/Smart_Toilet/docs/Smart_toilet_users_guide.html">
+                    <img src="../toolbox_docs/images/featured/smart-toilet.png"/>
+                    <div class="content">
+                        <div class="header"><b>NEW</b> Example: Smart Toilet</div>
+                        <div class="description">
+                            This new example demonstrates the ability of mmWave devices to enable realtime presence detection monitoring and contactless control of bathroom fixtures.   
+                        </div>
+                    </div>
+                    <div class="extra content">
+                        <span class="right floated">
+                            Works with <strong>xWRL6432 and IWRL6432AOP </strong>
+                        </span>
+                    </div>
+                </a>
+                <a class="card" href="../source/ti/examples/Industrial_and_Personal_Electronics/1D_Sensing/docs/mmwave_1d_sensing_user_guide.html">
+                    <img src="../toolbox_docs/images/featured/1d_sensing.png"/>
+                    <div class="content">
+                        <div class="header"><b>NEW</b> Example: 1D Sensing</div>
+                        <div class="description">
+                            The 1D sensing demo enables users to perform range finding, proximity detection, and collision avoidance along a single dimension.  The demo is able to detect range (100m+) with less than 1mm precision.
+                        </div>
+                    </div>
+                    <div class="extra content">
+                        <span class="right floated">
+                            Works with <strong>xWRLx432 and IWRL6432AOP</strong>
+                        </span>
+                    </div>
+                </a>
+                <a class="card" href="../source/ti/examples/Automotive_InCabin_Security_and_Safety/InCabin_examples_overview.html">
+                    <img src="../toolbox_docs/images/featured/incabin_demos.jpg"/>
+                    <div class="content">
+                        <div class="header">In-Cabin AWRL6844 Demos</div>
+                        <div class="description">
+                            The <b>new</b> AWRL6844 device offers scalability from low power to high performance applications like occupancy monitoring, child presence detection, and intrusion detection.
+                        </div>
+                    </div>
+                    <div class="extra content">
+                        <span class="right floated">
+                            Works with <strong>AWRL6844</strong>
+                        </span>
+                    </div>
+                </a>
+            </div>
+            <!-- START Horizontal Dividers -->
+            <!-- Application Overviews -->
+            <h2 class="ui horizontal divider red header">
+                Application Overviews
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <div class="right aligned fourteen wide column">
+                        Quick briefs on specific applications of TI Radar Sensors, highlighting relevant collateral for that specific application.
+                    </div>
+                    <a href="../applications/applications_overview.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/industrial-technology-plant-icon.png" width="100"/>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Example Projects -->
+            <h2 class="ui horizontal divider teal header">
+                Example Projects
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <a href="../source/ti/examples/examples_overview.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/drivers-and-libraries-icon.png" width="100"/>
+                        </div>
+                    </a>
+                    <div class="fourteen wide column">
+                        Full examples for various different use cases that come with full source code
+                    </div>
+                </div>
+            </div>
+            <!-- Antenna Info -->
+            <h2 class="ui horizontal divider blue header">
+                Antenna Info
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <div class="right aligned fourteen wide column">
+                        Antenna design information for both TI evaluation modules as well as the modules from some of our third party partners
+                    </div>
+                    <a href="../hardware_docs/antenna_radiation_patterns/antennas_overview.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/applications-design-icon.png" width="100"/>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Experiments -->
+            <h2 class="ui horizontal divider orange header">
+                Experiments
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <a href="../tests_and_experiments/experiments_overview.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/graph-icon.png" width="100"/>
+                        </div>
+                    </a>
+                    <div class="fourteen wide column">
+                        Written reports showing various proof-of-concepts and examples of mmWave Radar Sensor performance
+                    </div>
+                </div>
+            </div>
+            <!-- Hardware Guides -->
+            <h2 class="ui horizontal divider olive header">
+                Hardware Guides
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <div class="right aligned fourteen wide column">
+                        Guides on how to configure the various evaluation modules provided by TI
+                    </div>
+                    <a href="../hardware_docs/evm_setup_operational_modes.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/reference-designs-icon.png" width="100"/>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Software Guides -->
+            <h2 class="ui horizontal divider pink header">
+                Software Guides
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <a href="../software_docs/Debugging_with_CCS_20.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/design-resource-academy-icon.png" width="100"/>
+                        </div>
+                    </a>
+                    <div class="fourteen wide column">
+                        Guides on how to use many of the software tools and features of the TI software ecosystem
+                    </div>
+                </div>
+            </div>
+            <!-- Tools -->
+            <h2 class="ui horizontal divider yellow header">
+                Tools
+            </h2>
+            <div class="ui middle aligned divided grid">
+                <div class="row">
+                    <div class="right aligned fourteen wide column">
+                        A collection of desktop tools to help with the evaluation of TI mmWave Radar Sensors
+                    </div>
+                    <a href="../tools/tools_overview.html">
+                        <div class="center aligned two wide column">
+                            <img src="../toolbox_docs/images/icons/tools-software-icon.png" width="100"/>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <h2 class="ui horizontal divider red header"></h2>
+            <!-- Download Link -->
+            <a href="../toolbox_docs/readme.html#via-web-browser-1">
+                <h1 class="ui horizontal divider red header">
+                    Click Here to Download Toolbox!
+                </h1>
+                <h2 class="ui horizontal divider red header"></h2>
+            </a>
+        </div>
+        <!-- START Section for old toolboxes -->
+        <div class="ui container">
+            <div class="ui grid">
+                <div class="row"></div>
+                <div class="ui card six wide column">
+                    <div class="content six wide">
+                        <div class="header">Looking for the Industrial, Automotive, or Platform Toolbox?</div>
+                        <div class="description">
+                            <p>With the release of the Radar Toolbox, the mmWave Industrial Toolbox, mmWave Automotive Toolbox, and mmWave Platform Toolbox have been deprecated.
+                                They are still available in TI Resource explorer by enabling them in the package manager. 
+                                Once open, just find the correct package, select it, and then enable the version which you are looking for.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="ui card ten wide column">
+                    <img src="../toolbox_docs/images/featured/package_manager.png">
+                    <hr class="solid">
+                    <br><img src="../toolbox_docs/images/featured/package_manager2.png">
+                    <hr class="solid">
+                    <br><img src="../toolbox_docs/images/featured/package_manager3.png">
+                </div>
+                <div class="row"></div>
+            </div>
+        </div>
+    </body>
+    <script>
+        $('.message .close')
+            .on('click', function() {
+              $(this)
+                .closest('.message')
+                .transition('fade')
+              ;
+            });
+        
+          $('.link.cards .image').dimmer({
+            on: 'hover'
+          });
+    </script>
+</html>
